@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Figtree', sans-serif;
+    
+}
+body{
+    background-color: hsl(47, 88%, 63%);
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 550px;
+    width: 400px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 10px 10px 3px black;
+}
+.main img{
+    width: 360px;
+    margin: 20px;
+    border-radius: 10px;
+}
+.main span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    height: 30px;
+    width: 90px;
+    background-color:hsl(47, 88%, 63%) ;
+    margin: 0 20px;
+    border-radius: 5px;
+}
+.main h3{
+    margin: 10px 20px;
+    font-weight: 600;
+    color: hsl(0, 0%, 7%);
+}
+.main h1{
+    font-size: 25px;
+    margin: 5px 20px;
+}
+.main p{
+    font-size: 16px;
+    color:hsl(0, 0%, 42%) ;
+    margin: 10px 20px;
+    font-weight: 600;
+    line-height: 30px;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+}
+.profile img{
+    width: 35px;
+}
+.profile h4{
+    font-weight: 900;
+}
+
+
+
+
+@media screen and (max-width:450px) {
+    
+    .main{
+        width: 320px;
+        height:470px ;
+    }
+    .main img{
+        width: 290px;
+        margin: 15px;
+    }
+    .main span{
+        height: 28px;
+        width: 80px;
+        font-size: 14px;
+        margin: 0 15;
+    }
+    .main h3{
+        margin: 5px 15px;
+        font-size: 14px;
+    }
+    .main h1{
+        font-size: 20px;
+        margin: 5px 15px;
+    }
+    .main p{
+        font-size: 14px;
+        margin: 5px 15px;
+    }
+
+
+    .profile img{
+        width: 30px;
+    }
+    .profile h4{
+        font-size: 14px;
+    }
+}

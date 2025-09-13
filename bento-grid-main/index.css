@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+.Box-Container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 4fr 3fr 3fr 4fr;
+    gap: 15px;
+    width: 80%;
+    max-width: 1000px;
+}
+.box{
+    background-color: #f51717;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+.box1  { grid-column: span 1; grid-row: span 2; background-color: #ffe4b5; } /* Tall box on left */
+.box2  { grid-column: span 2; grid-row: span 1; background-color: #6a5acd; } /* Large purple box */
+.box3  { grid-column: span 1; grid-row: span 3; background-color: #d8bfd8; } /* Right tall box */
+.box4  { grid-column: span 1; grid-row: span 2; background-color: #fff; } /* Small box */
+.box5  { grid-column: span 1; grid-row: span 2; background-color: #ffa07a; } /* Small box */
+.box6  { grid-column: span 1; grid-row: span 2; background-color: #ffdc00; } /* SAME SIZE as Box 1 */
+.box7  { grid-column: span 1; grid-row: span 1; background-color: #fffc55; } /* Small box */
+.box8  { grid-column: span 2; grid-row: span 1; background-color: #9370db; }      

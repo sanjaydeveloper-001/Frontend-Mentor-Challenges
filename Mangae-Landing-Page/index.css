@@ -1,0 +1,534 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+.fullPage{
+    height: max-content;
+    width: 1442px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.des{
+    position:absolute;
+    top: 0;
+    right: 0;
+    width: 600px;
+    z-index: -1;
+}
+.des2{
+    position:absolute;
+    top: 0;
+    right: 0;
+    width: 600px;
+    z-index: -1;
+    display: none;
+}
+.header{
+    height: 150px;
+    width: 1442px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+.header ul{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.header ul a{
+    font-size: 16px;
+    font-weight: 500;
+    color: hsl(233, 12%, 13%);
+}
+.header ul a:hover{
+    color: hsl(227, 12%, 61%);
+}
+.btn{
+    height: 40px;
+    width: 130px;
+    background-color:hsl(12, 88%, 59%) ;
+    border-radius: 35px;
+    border: none;
+    font-size: 16px;
+    color: white;
+    box-shadow: 0 5px 10px hsl(12, 88%, 59%);
+    cursor: pointer;
+}
+.btn:hover{
+    background-color:hsl(12, 88%, 59%,.8) ;
+}
+.close{
+    display:none;
+}
+.bars{
+    display: none;
+}
+.backg{
+    height: 1500px;
+    width: 450px;
+    background-color: black;
+    position: fixed;
+    opacity: .2;
+    z-index: 1;
+    display: none;
+}
+
+/* FirstPage */
+.Page1{
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1442px;
+    padding: 0 100px;
+    gap: 150px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 35px;
+    width: 500px;
+}
+.content h1{
+    font-size: 50px;
+    color:hsl(228, 39%, 23%) ;
+}
+.content p{
+    font-size: 16px;
+    margin-right: 150px;
+    color:hsl(227, 12%, 61%) ;
+    line-height: 25px;
+}
+.Page1 img{
+    width: 500px;
+}
+
+/* SecondPage */
+.Page2{
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    width: 1442px;
+    padding: 0 150px;
+    gap: 150px;
+    margin-top: 150px;
+}
+.content2{
+    width: 1400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+.content2 h1{
+    font-size: 40px;
+    color:hsl(228, 39%, 23%) ;
+}
+.content2 p{
+    font-size: 18px;
+    margin-right: 100px;
+    color:hsl(227, 12%, 61%) ;
+    line-height: 30px;
+}
+.ParaCouples{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    
+}
+.ParaC{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ParaC h1{
+    font-size: 20px;
+    color:hsl(228, 39%, 23%) ;
+}
+.Paraline{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.Paraline span{
+    height: 40px;
+    width: 80px;
+    border-radius: 20px;
+    background-color: hsl(12, 88%, 59%);
+    font-size: 20px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ParaC p{
+    font-size: 16px;
+    color:hsl(227, 12%, 61%) ;
+    line-height: 25px;
+    margin-right: 5px;
+    margin-left: 100px;
+}
+
+/* ThirdOPage */
+
+.Page3{
+    width: 1442px;
+    height: 600px;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.RollSide{
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    width: 1442px;
+    gap: 50px;
+    height: 400px;
+}
+.about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    height:180px; 
+    background-color: hsl(0, 0%, 98%);
+    padding:0 30px;
+    text-align: center; 
+}
+.about img{
+    width: 80px;
+    position: relative;
+    bottom: 50px;
+}
+.about h4{
+    font-size: 16px;
+}
+.about p {
+    font-size: 14px;
+    color: hsl(227, 12%, 61%);
+    line-height: 20px;
+    max-width: 400px; 
+    text-align: center; 
+}
+
+
+/* Footer1 */
+.Footer1{
+    height: 200px;
+    width: 100%;
+    background: url('images/bg-simplify-section-desktop.svg');
+    background-color:hsl(12, 88%, 59%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 500px;
+}
+.Footer1 h1{
+    font-size: 30px;
+    width: 400px;
+    color: aliceblue;
+}
+#bt1{
+    background-color: aliceblue;
+    color:hsl(12, 88%, 59%) ;
+    font-weight: 700;
+}
+
+/* Footer2 */
+.Footer2{
+    height: 250px;
+    width: 1442px;
+    background-color:hsl(228, 40%, 12%) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.Box{
+    width: 300px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.box1 img{
+    width: 150px;
+}
+.box1{
+    align-items: center;
+    gap: 50px;
+}
+.social{
+    display: flex;
+    gap: 15px;
+}
+.social img{
+    width: 15px;
+}
+
+.box2{
+    width: 500px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center ;
+    gap: 85px;
+}
+.inbox{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.box2 a{
+    color: aliceblue;
+    font-size: 15px;
+}
+.box2 a:hover{
+    color: hsl(227, 12%, 61%);
+}
+
+.box4{
+    gap: 40px;
+}
+.updatebox{
+    display: flex;
+    gap: 15px;
+}
+.box4 input{
+    height: 35px;
+    width: 180px;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+    padding-left: 20px;
+    font-size: 13px;
+    color: hsl(227, 12%, 61%);
+}
+.box4 button{
+    height: 35px;
+    width: 60px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    background-color:hsl(12, 88%, 59%) ;
+    font-size: 20px;
+    color: aliceblue;
+}
+.box4 h4{
+    margin-left: 40px;
+    font-size: 10px;
+    color:hsl(227, 12%, 61%);
+}
+
+
+
+
+/* Media */
+
+@media screen and (max-width:450px) {
+
+    .fullPage{
+        width: 430px;
+    }
+    .des{
+        display: none;
+    }
+    .des2{
+        display: flex;
+        width: 350px;
+    }
+    .header{
+        width: 430px;
+        height: 100px;
+        gap: 150px;
+    }
+    .header ul{
+        flex-direction: column;
+        position: fixed;
+        top: 100px;
+        height: 350px;
+        width: 360px;
+        margin: 0 15px;
+        background-color: white;
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 2;
+
+    }
+    .header button{
+        display: none;
+    }
+    .close{
+        position: fixed;
+        top: 40px;
+        right: 40px;
+        width: 25px;
+        z-index: 2;
+    }
+    .bars{
+        display: block;
+    }
+    .des{
+        width: 300px;
+        display: none;
+    }
+
+    /* FirstPAge */
+    .Page1{
+        width: 300px;
+        margin-top: 150px;
+        flex-direction: column-reverse;
+        gap: 50px;
+
+    }
+    .Page1 img{
+        width: 350px;
+    }
+    .content{
+        width: 300px;
+        text-align: center;
+        align-items: center;
+    }
+    .content h1{
+        font-size: 35px;
+    }
+    .content p{
+        margin: 0;
+    }
+
+
+    /* SecondPage */
+    .Page2{
+        flex-direction: column;
+        width: 430px;
+        height: 800px;
+        gap: 50px;
+        padding: 0;
+    }
+    .content2{
+        width: 430px;
+        justify-content: center;
+        text-align: center;
+    }
+    .content2 h1{ 
+        font-size: 30px;
+    }
+    .content2 p{
+        margin: 0 20px;
+    }
+    .ParaCouples{
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+    .ParaC{
+        gap: 10px;
+    }
+    .ParaC h1{
+        font-size: 16px;
+    }
+    .Paraline{
+        background-color: hsl(13, 100%, 96%);
+        gap: 15px;
+        margin-left: 30px;
+        border-radius: 20px 0 0 20px;
+        
+    }
+    .Paraline span{
+        height: 35px;
+        width: 55px;
+        font-size: 18px;
+    }
+    .ParaC p{
+        font-size: 13px;
+        margin: 0;
+        text-align: center;
+        margin: 0 20px;
+    }
+
+    /* ThirdPage */
+
+    .Page3{
+        width: 430px;
+    }
+    .RollSide{
+        width: 380px;
+    }
+    .about{
+        width: 380px;
+        height: 180px;
+    }
+    .about img{
+        width: 60px;
+    }
+    .about p{
+        font-size: 12px;
+    }
+
+    /* Footer1 */
+    .Footer1{
+        height:300px ;
+        width:430px ;
+        gap: 50px;
+        flex-direction: column;
+    }
+    .Footer1 h1{
+        width: 260px;
+        text-align: center;
+    }
+
+    /* footer2 */
+
+    .Footer2{
+        width: 430px;
+        height: 600px;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items:center ;
+        gap: 10px;
+    }
+    .Box{
+        width: 350px;
+        height: 200px;
+    }
+    .box4{
+        height: 150px;
+        padding-top: 50px;
+    }
+    .box4 input{
+        height: 45px;
+        width: 280px;
+    }
+    .box4 button{
+        height: 45px;
+        width: 65px;
+    }
+    .box4 h4{
+        position: relative;
+        top: 420px;
+        margin-left: 80px;
+    }
+
+
+}

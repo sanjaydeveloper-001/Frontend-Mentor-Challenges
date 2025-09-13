@@ -1,0 +1,95 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: rgb(210, 210, 210);
+}
+body{
+    background:url('../assets/technology/background-technology-desktop.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: 100;
+    font-family: "Cinzel", serif;
+
+
+}
+
+/* Header */
+.Header{
+    height: 150px;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+    gap: 50px;
+}
+#bars{
+    display: none;
+    font-size: 30px;
+    position: absolute;
+    right: 40px;
+    top: 60px;
+}
+.Header img{
+    width: 50px;
+}
+.line{
+    width: 480px;
+    height: 2px;
+    background-color: rgb(255, 255, 255,.3);
+    z-index: 1;
+}
+.ulclass{
+    height: 80px;
+    width: 900px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1));
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    position: absolute;
+    right: 0;
+    top:35px;
+    padding-left: 100px;
+    z-index: 0;
+}
+nav ul li{
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+nav ul li a{
+    font-size: 15px;
+    font-family: "Cinzel", serif;
+    color: white;
+}
+nav ul li a span{
+    font-weight: 700;
+}
+nav ul li:hover , .active{
+    padding-top: 2px;
+    border-bottom: 3.5px solid white;
+}
+
+/* content */
+
+.Content{
+    display: flex;
+    flex-direction: column;
+}
+.nametag{
+    font-size: 25px;
+    font-family: "Cinzel", serif;
+    letter-spacing: -1px;
+    color: white;
+    
+    font-weight: 100;
+    letter-spacing: 2px;
+}
+.nametag span{
+    color: rgb(109, 109, 109);
+}

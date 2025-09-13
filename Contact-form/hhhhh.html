@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Change Box Background Color with Radio Buttons</title>
+  <style>
+    .color-box {
+      width: 200px;
+      height: 200px;
+      background-color: grey; /* Default color */
+      margin-top: 20px;
+      margin-bottom: 10px;
+      display: inline-block;
+      margin-right: 20px;
+    }
+  </style>
+</head>
+<body>
+  <label>
+    <input type="radio" name="box1" id="red1" />
+    Red for Box 1
+  </label>
+  <br>
+  <label>
+    <input type="radio" name="box2" id="green2" />
+    Green for Box 2
+  </label>
+  <br>
+  <label>
+    <input type="radio" name="box3" id="blue3" />
+    Blue for Box 3
+  </label>
+
+  <!-- Box 1 -->
+  <div class="color-box" id="box1"></div>
+
+  <!-- Box 2 -->
+  <div class="color-box" id="box2"></div>
+
+  <!-- Box 3 -->
+  <div class="color-box" id="box3"></div>
+
+  <script>
+    // Get the radio buttons and box elements
+    const redRadio = document.getElementById('red1');
+    const greenRadio = document.getElementById('green2');
+    const blueRadio = document.getElementById('blue3');
+    const box1 = document.getElementById('box1');
+    const box2 = document.getElementById('box2');
+    const box3 = document.getElementById('box3');
+
+    // Function to reset all boxes to their default color
+    function resetColors() {
+      box1.style.backgroundColor = 'grey';
+      box2.style.backgroundColor = 'grey';
+      box3.style.backgroundColor = 'grey';
+    }
+
+    // Event listeners for each radio button
+    redRadio.addEventListener('change', function() {
+      if (redRadio.checked) {
+        resetColors(); // Reset all boxes
+        box1.style.backgroundColor = 'red'; // Change Box 1 color
+      }
+    });
+
+    greenRadio.addEventListener('change', function() {
+      if (greenRadio.checked) {
+        resetColors(); // Reset all boxes
+        box2.style.backgroundColor = 'green'; // Change Box 2 color
+      }
+    });
+
+    blueRadio.addEventListener('change', function() {
+      if (blueRadio.checked) {
+        resetColors(); // Reset all boxes
+        box3.style.backgroundColor = 'blue'; // Change Box 3 color
+      }
+    });
+  </script>
+</body>
+</html>

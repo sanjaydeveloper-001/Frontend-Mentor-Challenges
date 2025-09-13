@@ -1,0 +1,640 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background-color: white;
+    font-family: 'Rubik', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/*Design*/
+.design{
+    position: absolute;
+    height: 400px;
+    width: 550px;
+    margin-top: 10px;
+    background-color: hsl(231, 69%, 60%);
+    z-index: 0;
+    top: 320px;
+    right: 0;
+    border-radius: 200px 0 0 200px;
+}
+#design1{
+    top: 1280px;
+    left: 0;
+    transform: rotate(180deg);
+}
+
+
+/*Frontpage*/
+
+.Frontpage{
+    height: 650px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+.header{
+    position: absolute;
+    display: flex;
+    gap: 450px;
+    z-index: 2;
+    top: 50px;
+}
+
+.header nav ul li{
+    display: inline;
+    padding: 15px 35px;
+    z-index: 2;
+}
+.header nav ul li a{
+    font-size: 15px;
+    font-weight:500 ;
+    color: hsl(230, 3%, 38%);
+}
+.header nav ul li a:hover{
+    color: hsl(0, 94%, 66%);
+}
+
+.header input{
+    display:none;
+    position: absolute;
+}
+.Bar{
+    cursor: pointer;
+    font-size: 55px;
+    color: hsl(229, 31%, 21%);
+    display: none;
+}
+.xx{
+    display: none;
+}
+
+
+
+.login{
+    padding: 15px 35px;
+    background-color: hsl(0, 94%, 66%);
+    border-radius: 5px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.login:hover{
+    background: none;
+    color: hsl(0, 94%, 66%);
+    border: 3px solid hsl(0, 94%, 66%);
+    padding: 12px 32px;
+}
+.main img{
+    position: absolute;
+    right: 50px;
+    top: 200px;
+    width: 700px;
+    z-index: 0;
+}
+
+.header img{
+    height: 30px;
+    z-index: 2;
+}
+.main{
+   
+    margin-top: 30px;
+    z-index: 2;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.para{
+    width: 500px;
+    position: absolute;
+    left: 180px;
+    bottom: 100px;
+}
+.para h1{
+    font-size: 50px;
+    font-weight: 500;
+}
+.para p{
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: 200px;
+    color: hsl(229, 8%, 60%);
+    line-height: 30px;
+}
+.para button{
+    padding: 16px 30px;
+    border-radius: 5px;
+    border: none;
+    font-size: 15px;
+    font-weight: 500px;
+    margin-top: 30px;
+    margin-right: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-shadow: 0 5px 5px hsl(232, 100%, 95%);
+    cursor: pointer;
+}
+.but{
+    background-color:hsl(231, 69%, 60%) ;
+    color: white;
+}
+.but:hover{
+    padding: 14px 28px;
+    background: none;
+    color: hsl(231, 69%, 60%);
+    border:2px solid hsl(231, 69%, 60%);
+}
+.but1{
+    background-color: none;
+    color:black;
+}
+.but1:hover{
+    padding: 14px 28px;
+    background: none;
+    border: 2px solid black;
+}
+
+
+/*SecondPage*/
+
+.Secondpage{
+    height: 850px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Secondpage img{
+    position: absolute;
+    left: 200px;
+    top: 1200px;
+}
+.para2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 550px;
+    margin-top: 200px;
+}
+.para2 h1{
+    font-weight: 500;
+}
+.para2 p{
+    margin-top:30px ;
+    font-size: 18px;
+    text-align: center;
+    line-height: 30px;
+    color: hsl(229, 8%, 60%);
+}
+.boxs{
+    display: flex;
+}
+.box{
+    height: 80px;
+    width: 250px;
+    display: flex;
+    font-size: 16px;
+    font-weight: 200;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    cursor: pointer;
+}
+.box:hover{
+    font-weight: 500;
+    color: hsl(0, 94%, 66%);
+}
+
+/* Do bor for script */
+.dobor{
+    border-bottom: 4px solid hsl(0, 94%, 66%);
+}
+/* De bor for script */
+.debor{
+    border-bottom: 1px solid hsl(229, 8%, 60%);
+}
+
+.pakkam{
+    height: 300px;
+    width: 550px;
+    position: absolute;
+    right: 105px;
+    top: 1250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: transparent;
+
+}
+.block{
+    display: block;
+}
+.none{
+    display: none;
+}
+
+.pakkam h1{
+    font-size: 30px;
+    font-weight: 700;
+}
+.pakkam p{
+    margin-top:30px ;
+    font-size: 18px;
+    line-height: 30px;
+    color: hsl(229, 8%, 60%);
+    padding-right: 100px;
+}
+.Moinfo{
+    position: absolute;
+    right: 550px;
+    top: 1450px;
+    padding: 15px 20px;
+    font-size: 13px;
+    background-color: hsl(231, 69%, 60%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* Third page */
+
+.Thirdpage{
+    padding-top: 100px;
+    height:1050px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.extensions{
+    display: flex;
+    gap: 40px;
+}
+.exten{
+    height: 380px;
+    width: 280px;
+    margin-top: 50px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 7px 10px hsl(220, 7%, 84%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+#ex2{
+    margin-top: 100px;
+}
+#ex3{
+    margin-top: 150px;
+}
+.exten h1{
+    font-size: 20px;
+    font-weight: 550;
+    margin-top: 40px;
+}
+.exten h2{
+    font-size: 15px;
+    font-weight: 500;
+    color:hsl(229, 8%, 60%) ;
+}
+.eximg{
+    width: 100px;
+}
+.bg{
+    width: 100%;
+    height: 5px;
+    margin-top: 30px;
+}
+.exten button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: hsl(231, 69%, 60%);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.exten button:hover{
+    background:none;
+    border: 3px solid hsl(231, 69%, 60%);
+    padding: 13px 38px;
+    color: hsl(231, 69%, 60%);
+}
+
+
+
+/*FourthPage */
+
+.Fourthpage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 1000px;
+    
+}
+
+#forthpara{
+    padding: 0 10px;
+    margin-top: 80px;
+}
+
+.downpara{
+    margin-top: 50px;
+    width: 550px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+}
+.downp{
+    display: flex;
+    font-size: 20px;
+    color: black;
+    font-weight: 400;
+    height: 80px;
+    align-items: center;
+    cursor: pointer;
+}
+.downp:hover{
+    color:hsl(0, 94%, 66%);
+}
+.downp i{
+    position: absolute;
+    right: 500px;
+    font-size: 25px;
+    color: hsl(231, 69%, 60%);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.hr{
+    height: 1px;
+    width: 550px;
+    background-color: hsl(229, 8%, 60%);
+}
+.pnone{
+    display: none;
+}
+.pblock{
+    display: block;
+}
+.downbrief p{
+    font-size: 18px;
+    color: hsl(229, 8%, 60%);
+    padding: 20px 0;
+    line-height: 35px;
+}
+.Moinfo2{
+    height: 50px;
+    width: 110px;
+    font-size: 13px;
+    background-color: hsl(231, 69%, 60%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    position: relative;
+    left: 220px;
+    top: 50px;
+}
+
+
+/*Fifth page */
+
+
+.Fifthpage{
+    height: 410px;
+    background-color:hsl(231, 69%, 60%) ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    color: white;
+    padding-bottom: 10px;
+}
+.Fifthpage h1{
+    font-size: 35px;
+    font-weight: 500;
+    padding: 0 500px;
+    text-align: center;
+}
+.Fifthpage h3{
+    font-size: 15px;
+    letter-spacing: 5px;
+    font-weight: 500;
+}
+.Fifthpage input{
+    position: absolute;
+    height: 50px;
+    width: 340px;
+    border: none;
+    border-radius: 5px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-weight: 500;
+    color: black;
+    left: 520px;
+    z-index: 2;
+}
+.Fifthpage input:focus{
+    outline: none;
+}
+.Fifthpage input::placeholder{
+    color: hsl(229, 8%, 60%);
+}
+.Fifthpage button{
+    position: absolute;
+    left: 880px;
+    height: 50px;
+    width: 140px;
+    border: none;
+    border-radius: 5px;
+    background-color:hsl(0, 94%, 66%) ;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.Fifthpage button:hover{
+    border: 3px solid hsl(0, 94%, 66%) ;
+    background-color: white;
+    color: hsl(0, 94%, 66%) ;
+}
+
+.error{
+    position: absolute;
+    left: 517px;
+    top: 3837px;
+    height: 85px;
+    width: 348px;
+    background-color:hsl(0, 94%, 66%) ;
+    border-radius: 6px;
+    font-size: 13px;
+    z-index: 1;
+    display: flex;
+    align-items: end;
+    padding-bottom: 8px;
+    padding-left: 15px;
+    font-style: italic;
+    font-weight: 500;
+    display: none;
+}
+.error2{
+    position: absolute;
+    right: 675px;
+    top: 3850px;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color:hsl(0, 94%, 66%) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    font-size: 15px;
+    display: none;
+}
+
+
+
+/*Footer*/
+
+.footer{
+    height: 100px;
+    background-color: #242A45;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 50px;
+}
+.footer img{
+    height: 30px;
+    
+}
+.footer nav ul{
+    display: flex;
+    gap: 50px;
+}
+.footer nav ul li a{
+    color: white;
+    font-size: 15px;
+}
+.footer nav ul li a:hover{
+    color: hsl(0, 94%, 66%);
+    font-weight: 100;
+}
+.footer i{
+    font-size: 30px;
+    color: white;
+
+    cursor: pointer;
+}
+.footer i:hover{
+    color:hsl(0, 94%, 66%);
+}
+#i1{
+    margin-left: 500px;
+}
+
+
+
+/* Media */
+
+
+@media screen and (max-width:450px) {
+
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    /*Design */
+
+    .design{
+        top: 420px;
+        left: 280px;
+        height: 800px;
+        width:1160px;
+        border-radius: 350px 0 0 350px;
+    }
+
+    #design1{
+        top: 2300px;
+    }
+    /* Header */
+    .header{
+        top: 100px;
+        gap: 350px;
+        left: 300px;
+    }
+    .header img{
+        height: 100px;
+    }
+    .header nav ul{
+        display: none;
+    }    
+    .Bar{
+        display: flex;
+    }
+
+    /*Main*/
+    
+    .main img{
+        right: -650px;
+        left:50px;
+        width: 1400px;
+        
+    }
+    .Frontpage{
+           height: 1800px ; 
+    }
+    .para{
+        left: 300px;
+        top: 1500px;
+        width: 1100px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;    
+        text-align: center;
+    }
+    .para h1{
+        font-size: 100px;
+    }
+    .para p{
+        font-size: 55px;
+        line-height: 80px;
+    }
+    .para button{
+        padding: 70px 100px;
+        font-size: 40px;
+        margin-right: 50px;
+    }
+
+    
+
+    
+}
